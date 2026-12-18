@@ -1,6 +1,6 @@
 {
 	"name": "@bylocico/testcontainers-rustfs",
-	"version": "1.0.7",
+	"version": "1.1.0-preview.2",
 	"description": "Testcontainers wrapper for RustFS — an S3-compatible object store written in Rust.",
 	"keywords": [
 		"testcontainers",
