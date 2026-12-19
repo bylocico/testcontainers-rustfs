@@ -26,6 +26,7 @@ jobs:
         node-version:
           - 22.x
           - 24.x
+          - 26.x
     env:
       RUSTFS_IMAGE: ${{ github.event.inputs.rustfs_image || 'rustfs/rustfs:1.0.0-beta.1' }}
     steps:
